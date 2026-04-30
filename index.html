@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Component Library</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 min-h-screen flex flex-col">
+
+    <header class="bg-white border-b border-slate-200 px-6 py-5 md:px-10 md:py-6">
+      <div class="max-w-4xl mx-auto">
+        <h1 class="text-2xl font-bold tracking-tight">Component Library</h1>
+      </div>
+    </header>
+
+    <main class="flex-1 px-6 py-10 md:px-10 md:py-16">
+      <div class="max-w-4xl mx-auto">
+        <p class="text-slate-600 text-lg leading-relaxed mb-12">
+          A living reference of UI components built with Tailwind CSS. Each section below demonstrates a single pattern — structure, variants, and usage notes.
+        </p>
+
+        <section id="components" class="space-y-20">
+
+          <!-- ─── 1. Buttons ─────────────────────────────────────────── -->
+          <section aria-labelledby="heading-buttons">
+            <h2 id="heading-buttons" class="text-xl font-semibold mb-6 pb-3 border-b border-slate-200">Buttons</h2>
+            <div class="flex flex-wrap gap-3 items-center">
+              <!-- Primary -->
+              <button type="button"
+                class="px-4 py-2 rounded-md bg-blue-600 text-white text-sm font-medium
+                       hover:bg-blue-700 focus-visible:outline-none focus-visible:ring-2
+                       focus-visible:ring-blue-600 focus-visible:ring-offset-2 transition-colors">
+                Primary
+              </button>
+              <!-- Secondary -->
+              <button type="button"
+                class="px-4 py-2 rounded-md border border-blue-600 text-blue-600 text-sm font-medium
+                       hover:bg-blue-50 focus-visible:outline-none focus-visible:ring-2
+                       focus-visible:ring-blue-600 focus-visible:ring-offset-2 transition-colors">
+                Secondary
+              </button>
+              <!-- Ghost -->
+              <button type="button"
+                class="px-4 py-2 rounded-md text-slate-700 text-sm font-medium
+                       hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2
+                       focus-visible:ring-slate-400 focus-visible:ring-offset-2 transition-colors">
+                Ghost
+              </button>
+              <!-- Destructive -->
+              <button type="button"
+                class="px-4 py-2 rounded-md bg-red-600 text-white text-sm font-medium
+                       hover:bg-red-700 focus-visible:outline-none focus-visible:ring-2
+                       focus-visible:ring-red-600 focus-visible:ring-offset-2 transition-colors">
+                Destructive
+              </button>
+              <!-- Disabled -->
+              <button type="button" disabled
+                class="px-4 py-2 rounded-md bg-blue-600 text-white text-sm font-medium
+                       opacity-40 cursor-not-allowed">
+                Disabled
+              </button>
+            </div>
+          </section>
+
+          <!-- ─── 2. Form Inputs ──────────────────────────────────────── -->
+          <section aria-labelledby="heading-inputs">
+            <h2 id="heading-inputs" class="text-xl font-semibold mb-6 pb-3 border-b border-slate-200">Form Inputs</h2>
+            <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
+
+              <!-- Text -->
+              <div>
+                <label for="input-text" class="block text-sm font-medium text-slate-700 mb-1">Full name</label>
+                <input id="input-text" type="text" name="name" autocomplete="name"
+                  placeholder="Jane Doe"
+                  aria-describedby="input-text-hint"
+                  class="w-full rounded-md border border-slate-300 px-3 py-2 text-sm text-slate-900
+                         placeholder:text-slate-400 bg-white
+                         focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent" />
+                <p id="input-text-hint" class="mt-1.5 text-xs text-slate-500">Enter your first and last name.</p>
+              </div>
+
+              <!-- Email -->
+              <div>
+                <label for="input-email" class="block text-sm font-medium text-slate-700 mb-1">Email address</label>
+                <input id="input-email" type="email" name="email" autocomplete="email"
+                  placeholder="you@example.com"
+                  aria-describedby="input-email-hint"
+                  class="w-full rounded-md border border-slate-300 px-3 py-2 text-sm text-slate-900
+                         placeholder:text-slate-400 bg-white
+                         focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent" />
+                <p id="input-email-hint" class="mt-1.5 text-xs text-slate-500">We'll never share your email with anyone.</p>
+              </div>
+
+              <!-- Password -->
+              <div>
+                <label for="input-password" class="block text-sm font-medium text-slate-700 mb-1">Password</label>
+                <input id="input-password" type="password" name="password" autocomplete="current-password"
+                  placeholder="••••••••"
+                  aria-describedby="input-password-hint"
+                  class="w-full rounded-md border border-slate-300 px-3 py-2 text-sm text-slate-900
+                         placeholder:text-slate-400 bg-white
+                         focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent" />
+                <p id="input-password-hint" class="mt-1.5 text-xs text-slate-500">Minimum 8 characters.</p>
+              </div>
+
+              <!-- Textarea -->
+              <div>
+                <label for="input-textarea" class="block text-sm font-medium text-slate-700 mb-1">Message</label>
+                <textarea id="input-textarea" name="message" rows="4"
+                  placeholder="Write your message here…"
+                  aria-describedby="input-textarea-hint"
+                  class="w-full rounded-md border border-slate-300 px-3 py-2 text-sm text-slate-900
+                         placeholder:text-slate-400 bg-white resize-y
+                         focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent"></textarea>
+                <p id="input-textarea-hint" class="mt-1.5 text-xs text-slate-500">Maximum 500 characters.</p>
+              </div>
+
+            </div>
+          </section>
+
+          <!-- ─── 3. Select ───────────────────────────────────────────── -->
+          <section aria-labelledby="heading-select">
+            <h2 id="heading-select" class="text-xl font-semibold mb-6 pb-3 border-b border-slate-200">Select</h2>
+            <div class="max-w-xs">
+              <label for="select-country" class="block text-sm font-medium text-slate-700 mb-1">Country</label>
+              <div class="relative">
+                <select id="select-country" name="country"
+                  aria-describedby="select-country-hint"
+                  class="w-full appearance-none rounded-md border border-slate-300 bg-white
+                         px-3 py-2 pr-8 text-sm text-slate-900
+                         focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent">
+                  <option value="">Select a country…</option>
+                  <option value="ph">Philippines</option>
+                  <option value="us">United States</option>
+                  <option value="gb">United Kingdom</option>
+                  <option value="au">Australia</option>
+                  <option value="jp">Japan</option>
+                </select>
+                <!-- Decorative chevron -->
+                <span aria-hidden="true"
+                  class="pointer-events-none absolute inset-y-0 right-3 flex items-center text-slate-400 text-xs">
+                  ▾
+                </span>
+              </div>
+              <p id="select-country-hint" class="mt-1.5 text-xs text-slate-500">Used for shipping calculations.</p>
+            </div>
+          </section>
+
+          <!-- ─── 4. Cards ────────────────────────────────────────────── -->
+          <section aria-labelledby="heading-cards">
+            <h2 id="heading-cards" class="text-xl font-semibold mb-6 pb-3 border-b border-slate-200">Cards</h2>
+            <div class="grid grid-cols-1 gap-6 md:grid-cols-3">
+
+              <!-- Basic -->
+              <article class="bg-white rounded-xl border border-slate-200 p-5">
+                <h3 class="text-base font-semibold mb-2">Basic Card</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  A simple content container with a title and supporting body copy. No image, no actions.
+                </p>
+              </article>
+
+              <!-- With image -->
+              <article class="bg-white rounded-xl border border-slate-200 overflow-hidden">
+                <div class="h-36 bg-gradient-to-br from-blue-100 to-blue-200 flex items-center justify-center text-blue-400 text-4xl" aria-hidden="true">▦</div>
+                <div class="p-5">
+                  <h3 class="text-base font-semibold mb-2">Card with Image</h3>
+                  <p class="text-sm text-slate-600 leading-relaxed">
+                    A top image region followed by title and body content.
+                  </p>
+                </div>
+              </article>
+
+              <!-- With actions -->
+              <article class="bg-white rounded-xl border border-slate-200 p-5 flex flex-col">
+                <h3 class="text-base font-semibold mb-2">Card with Actions</h3>
+                <p class="text-sm text-slate-600 leading-relaxed flex-1">
+                  Includes a button row at the bottom for primary and secondary actions.
+                </p>
+                <div class="flex gap-2 mt-5">
+                  <button type="button"
+                    class="px-3 py-1.5 rounded-md bg-blue-600 text-white text-xs font-medium
+                           hover:bg-blue-700 focus-visible:outline-none focus-visible:ring-2
+                           focus-visible:ring-blue-600 focus-visible:ring-offset-2 transition-colors">
+                    Confirm
+                  </button>
+                  <button type="button"
+                    class="px-3 py-1.5 rounded-md border border-slate-300 text-slate-700 text-xs font-medium
+                           hover:bg-slate-50 focus-visible:outline-none focus-visible:ring-2
+                           focus-visible:ring-slate-400 focus-visible:ring-offset-2 transition-colors">
+                    Cancel
+                  </button>
+                </div>
+              </article>
+
+            </div>
+          </section>
+
+          <!-- ─── 5. Alerts ───────────────────────────────────────────── -->
+          <section aria-labelledby="heading-alerts">
+            <h2 id="heading-alerts" class="text-xl font-semibold mb-6 pb-3 border-b border-slate-200">Alerts</h2>
+            <div class="space-y-3">
+
+              <div role="status" class="flex items-start gap-3 rounded-lg border border-blue-200 bg-blue-50 px-4 py-3">
+                <span aria-hidden="true" class="mt-0.5 text-blue-500 text-sm font-bold shrink-0">ℹ</span>
+                <div>
+                  <p class="text-sm font-medium text-blue-800">Info</p>
+                  <p class="text-sm text-blue-700">Your session will expire in 15 minutes.</p>
+                </div>
+              </div>
+
+              <div role="status" class="flex items-start gap-3 rounded-lg border border-green-200 bg-green-50 px-4 py-3">
+                <span aria-hidden="true" class="mt-0.5 text-green-500 text-sm font-bold shrink-0">✓</span>
+                <div>
+                  <p class="text-sm font-medium text-green-800">Success</p>
+                  <p class="text-sm text-green-700">Your changes have been saved successfully.</p>
+                </div>
+              </div>
+
+              <div role="alert" class="flex items-start gap-3 rounded-lg border border-yellow-200 bg-yellow-50 px-4 py-3">
+                <span aria-hidden="true" class="mt-0.5 text-yellow-600 text-sm font-bold shrink-0">⚠</span>
+                <div>
+                  <p class="text-sm font-medium text-yellow-800">Warning</p>
+                  <p class="text-sm text-yellow-700">This action cannot be undone. Proceed with caution.</p>
+                </div>
+              </div>
+
+              <div role="alert" class="flex items-start gap-3 rounded-lg border border-red-200 bg-red-50 px-4 py-3">
+                <span aria-hidden="true" class="mt-0.5 text-red-500 text-sm font-bold shrink-0">✕</span>
+                <div>
+                  <p class="text-sm font-medium text-red-800">Error</p>
+                  <p class="text-sm text-red-700">Failed to submit the form. Please check your inputs.</p>
+                </div>
+              </div>
+
+            </div>
+          </section>
+
+          <!-- ─── 6. Badges ───────────────────────────────────────────── -->
+          <section aria-labelledby="heading-badges">
+            <h2 id="heading-badges" class="text-xl font-semibold mb-6 pb-3 border-b border-slate-200">Badges</h2>
+            <div class="flex flex-wrap gap-4 items-center">
+
+              <!-- Default text badges -->
+              <span class="inline-flex items-center rounded-full bg-slate-100 px-2.5 py-0.5 text-xs font-medium text-slate-700">Default</span>
+              <span class="inline-flex items-center rounded-full bg-blue-100 px-2.5 py-0.5 text-xs font-medium text-blue-700">Info</span>
+              <span class="inline-flex items-center rounded-full bg-green-100 px-2.5 py-0.5 text-xs font-medium text-green-700">Success</span>
+              <span class="inline-flex items-center rounded-full bg-yellow-100 px-2.5 py-0.5 text-xs font-medium text-yellow-800">Warning</span>
+              <span class="inline-flex items-center rounded-full bg-red-100 px-2.5 py-0.5 text-xs font-medium text-red-700">Error</span>
+
+              <!-- Dot indicators -->
+              <span aria-label="Status: active" class="inline-flex items-center gap-1.5">
+                <span aria-hidden="true" class="h-2 w-2 rounded-full bg-green-500"></span>
+                <span class="text-xs text-slate-600">Active</span>
+              </span>
+              <span aria-label="Status: offline" class="inline-flex items-center gap-1.5">
+                <span aria-hidden="true" class="h-2 w-2 rounded-full bg-slate-400"></span>
+                <span class="text-xs text-slate-600">Offline</span>
+              </span>
+
+              <!-- Count badge -->
+              <span aria-label="12 notifications"
+                class="inline-flex items-center justify-center rounded-full bg-red-600 text-white
+                       text-xs font-semibold h-5 min-w-[1.25rem] px-1.5">
+                12
+              </span>
+
+            </div>
+          </section>
+
+          <!-- ─── 7. Tabs ────────────────────────────────────────────── -->
+          <section aria-labelledby="heading-tabs">
+            <h2 id="heading-tabs" class="text-xl font-semibold mb-6 pb-3 border-b border-slate-200">Tabs</h2>
+            <div class="bg-white rounded-xl border border-slate-200 overflow-hidden">
+
+              <!-- Tab list -->
+              <div role="tablist" aria-label="Content sections" class="flex border-b border-slate-200">
+                <button id="tab-overview" role="tab"
+                  aria-selected="true" aria-controls="panel-overview"
+                  tabindex="0"
+                  class="px-5 py-3 text-sm font-medium border-b-2 border-blue-600 text-blue-600
+                         focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset
+                         focus-visible:ring-blue-600 transition-colors">
+                  Overview
+                </button>
+                <button id="tab-features" role="tab"
+                  aria-selected="false" aria-controls="panel-features"
+                  tabindex="-1"
+                  class="px-5 py-3 text-sm font-medium border-b-2 border-transparent text-slate-500
+                         hover:text-slate-700 hover:border-slate-300
+                         focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset
+                         focus-visible:ring-blue-600 transition-colors">
+                  Features
+                </button>
+                <button id="tab-specs" role="tab"
+                  aria-selected="false" aria-controls="panel-specs"
+                  tabindex="-1"
+                  class="px-5 py-3 text-sm font-medium border-b-2 border-transparent text-slate-500
+                         hover:text-slate-700 hover:border-slate-300
+                         focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset
+                         focus-visible:ring-blue-600 transition-colors">
+                  Specifications
+                </button>
+              </div>
+
+              <!-- Panels -->
+              <div id="panel-overview" role="tabpanel" aria-labelledby="tab-overview" class="p-6">
+                <h3 class="text-base font-semibold mb-2">Overview</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  Tabs organize content into separate views, showing one panel at a time. They reduce
+                  visual clutter while keeping related content accessible without a page reload.
+                </p>
+              </div>
+              <div id="panel-features" role="tabpanel" aria-labelledby="tab-features" hidden class="p-6">
+                <h3 class="text-base font-semibold mb-2">Features</h3>
+                <ul class="text-sm text-slate-600 leading-relaxed space-y-1 list-disc list-inside">
+                  <li>Keyboard navigation: ArrowLeft / ArrowRight move focus between tabs</li>
+                  <li>Home and End jump to the first and last tab</li>
+                  <li>Roving tabindex — only the active tab is in the natural tab order</li>
+                  <li>Panels hidden with the <code class="bg-slate-100 px-1 rounded">hidden</code> attribute for assistive-technology compatibility</li>
+                </ul>
+              </div>
+              <div id="panel-specs" role="tabpanel" aria-labelledby="tab-specs" hidden class="p-6">
+                <h3 class="text-base font-semibold mb-2">Specifications</h3>
+                <dl class="text-sm text-slate-600 space-y-2">
+                  <div class="flex gap-2">
+                    <dt class="font-medium text-slate-700 w-36 shrink-0">Pattern:</dt>
+                    <dd>WAI-ARIA Tabs (ARIA 1.1)</dd>
+                  </div>
+                  <div class="flex gap-2">
+                    <dt class="font-medium text-slate-700 w-36 shrink-0">JS required:</dt>
+                    <dd>Yes — click and keyboard handlers, vanilla only</dd>
+                  </div>
+                  <div class="flex gap-2">
+                    <dt class="font-medium text-slate-700 w-36 shrink-0">Dependencies:</dt>
+                    <dd>None</dd>
+                  </div>
+                </dl>
+              </div>
+
+            </div>
+          </section>
+
+          <!-- ─── 8. Modal / Dialog ─────────────────────────────────── -->
+          <section aria-labelledby="heading-modal">
+            <h2 id="heading-modal" class="text-xl font-semibold mb-6 pb-3 border-b border-slate-200">Modal / Dialog</h2>
+            <button id="modal-trigger" type="button"
+              class="px-4 py-2 rounded-md bg-blue-600 text-white text-sm font-medium
+                     hover:bg-blue-700 focus-visible:outline-none focus-visible:ring-2
+                     focus-visible:ring-blue-600 focus-visible:ring-offset-2 transition-colors">
+              Open Modal
+            </button>
+          </section>
+
+          <!-- ─── 9. Table ────────────────────────────────────────────── -->
+          <section aria-labelledby="heading-table">
+            <h2 id="heading-table" class="text-xl font-semibold mb-6 pb-3 border-b border-slate-200">Table</h2>
+            <div class="overflow-x-auto rounded-xl border border-slate-200">
+              <table class="w-full text-sm text-left" aria-label="Sample user data">
+                <caption class="sr-only">Sample user data with name, role, status, and join date columns.</caption>
+                <thead class="bg-slate-100 text-slate-600 uppercase text-xs tracking-wide">
+                  <tr>
+                    <th scope="col" class="px-4 py-3 font-semibold">Name</th>
+                    <th scope="col" class="px-4 py-3 font-semibold">Role</th>
+                    <th scope="col" class="px-4 py-3 font-semibold">Status</th>
+                    <th scope="col" class="px-4 py-3 font-semibold">Joined</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100">
+                  <tr class="bg-white hover:bg-slate-50 transition-colors">
+                    <td class="px-4 py-3 font-medium text-slate-900">Sean Silverio</td>
+                    <td class="px-4 py-3 text-slate-600">Admin</td>
+                    <td class="px-4 py-3"><span class="inline-flex items-center rounded-full bg-green-100 px-2 py-0.5 text-xs font-medium text-green-700">Active</span></td>
+                    <td class="px-4 py-3 text-slate-600">Jan 2024</td>
+                  </tr>
+                  <tr class="bg-slate-50 hover:bg-slate-100 transition-colors">
+                    <td class="px-4 py-3 font-medium text-slate-900">Jane Doe</td>
+                    <td class="px-4 py-3 text-slate-600">Editor</td>
+                    <td class="px-4 py-3"><span class="inline-flex items-center rounded-full bg-green-100 px-2 py-0.5 text-xs font-medium text-green-700">Active</span></td>
+                    <td class="px-4 py-3 text-slate-600">Mar 2024</td>
+                  </tr>
+                  <tr class="bg-white hover:bg-slate-50 transition-colors">
+                    <td class="px-4 py-3 font-medium text-slate-900">Carlos Reyes</td>
+                    <td class="px-4 py-3 text-slate-600">Viewer</td>
+                    <td class="px-4 py-3"><span class="inline-flex items-center rounded-full bg-slate-100 px-2 py-0.5 text-xs font-medium text-slate-600">Offline</span></td>
+                    <td class="px-4 py-3 text-slate-600">Jun 2024</td>
+                  </tr>
+                  <tr class="bg-slate-50 hover:bg-slate-100 transition-colors">
+                    <td class="px-4 py-3 font-medium text-slate-900">Priya Nair</td>
+                    <td class="px-4 py-3 text-slate-600">Editor</td>
+                    <td class="px-4 py-3"><span class="inline-flex items-center rounded-full bg-yellow-100 px-2 py-0.5 text-xs font-medium text-yellow-800">Pending</span></td>
+                    <td class="px-4 py-3 text-slate-600">Sep 2024</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <!-- ─── 10. Avatar ──────────────────────────────────────────── -->
+          <section aria-labelledby="heading-avatar">
+            <h2 id="heading-avatar" class="text-xl font-semibold mb-6 pb-3 border-b border-slate-200">Avatar</h2>
+            <div class="flex flex-wrap gap-10 items-center">
+
+              <!-- Single avatars — two sizes -->
+              <div class="flex items-center gap-4">
+                <span aria-label="Sean Silverio"
+                  class="inline-flex items-center justify-center h-10 w-10 rounded-full bg-blue-600 text-white text-sm font-semibold shrink-0">
+                  SS
+                </span>
+                <span aria-label="Jane Doe"
+                  class="inline-flex items-center justify-center h-12 w-12 rounded-full bg-violet-600 text-white text-base font-semibold shrink-0">
+                  JD
+                </span>
+              </div>
+
+              <!-- Group with overlap -->
+             <div role="group" aria-label="Team: Sean Silverio, Jane Doe, Carlos Reyes, and 2 others"
+  class="flex items-center">
+                <span aria-hidden="true"
+                  class="inline-flex items-center justify-center h-9 w-9 rounded-full bg-blue-600 text-white text-xs font-semibold ring-2 ring-white shrink-0">
+                  SS
+                </span>
+                <span aria-hidden="true"
+                  class="inline-flex items-center justify-center h-9 w-9 rounded-full bg-violet-600 text-white text-xs font-semibold ring-2 ring-white -ml-2 shrink-0">
+                  JD
+                </span>
+                <span aria-hidden="true"
+                  class="inline-flex items-center justify-center h-9 w-9 rounded-full bg-emerald-700 text-white text-xs font-semibold ring-2 ring-white -ml-2 shrink-0">
+                  CR
+                </span>
+                <span aria-hidden="true"
+                  class="inline-flex items-center justify-center h-9 w-9 rounded-full bg-slate-200 text-slate-600 text-xs font-semibold ring-2 ring-white -ml-2 shrink-0">
+                  +2
+                </span>
+              </div>
+
+            </div>
+          </section>
+
+        </section>
+      </div>
+    </main>
+
+    <footer class="bg-white border-t border-slate-200 px-6 py-5 md:px-10">
+      <div class="max-w-4xl mx-auto text-center text-sm text-slate-600">
+        &copy; 2026 Sean John Silverio. All rights reserved.
+      </div>
+    </footer>
+
+  <!-- Modal overlay — fixed, outside main layout flow -->
+  <div id="modal-overlay" style="display:none"
+    class="fixed inset-0 z-50 flex items-center justify-center bg-black/50 px-4">
+    <div id="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title"
+      class="w-full max-w-md bg-white rounded-xl shadow-xl flex flex-col max-h-[90vh]">
+
+      <!-- Header -->
+      <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 shrink-0">
+        <h2 id="modal-title" class="text-base font-semibold">Confirm action</h2>
+        <button id="modal-close" type="button" aria-label="Close dialog"
+          class="text-slate-400 hover:text-slate-600 rounded focus-visible:outline-none
+                 focus-visible:ring-2 focus-visible:ring-blue-600 transition-colors leading-none text-lg">
+          ✕
+        </button>
+      </div>
+
+      <!-- Body -->
+      <div class="px-6 py-5 overflow-y-auto text-sm text-slate-600 leading-relaxed">
+        <p>Are you sure you want to proceed? This will apply your changes immediately and cannot be undone.</p>
+        <p class="mt-3">Review your selections carefully before confirming.</p>
+      </div>
+
+      <!-- Footer -->
+      <div class="flex justify-end gap-3 px-6 py-4 border-t border-slate-200 shrink-0">
+        <button id="modal-cancel" type="button"
+          class="px-4 py-2 rounded-md border border-slate-300 text-slate-700 text-sm font-medium
+                 hover:bg-slate-50 focus-visible:outline-none focus-visible:ring-2
+                 focus-visible:ring-slate-400 focus-visible:ring-offset-2 transition-colors">
+          Cancel
+        </button>
+        <button id="modal-confirm" type="button"
+          class="px-4 py-2 rounded-md bg-blue-600 text-white text-sm font-medium
+                 hover:bg-blue-700 focus-visible:outline-none focus-visible:ring-2
+                 focus-visible:ring-blue-600 focus-visible:ring-offset-2 transition-colors">
+          Confirm
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const tablist = document.querySelector('[role="tablist"]');
+      if (!tablist) return;
+
+      const tabs = Array.from(tablist.querySelectorAll('[role="tab"]'));
+      const activeClasses   = ['border-blue-600', 'text-blue-600'];
+      const inactiveClasses = ['border-transparent', 'text-slate-500'];
+
+      function activate(tab) {
+        tabs.forEach(function (t) {
+          const isActive = t === tab;
+          t.setAttribute('aria-selected', String(isActive));
+          t.setAttribute('tabindex', isActive ? '0' : '-1');
+          activeClasses.forEach(function (c) { t.classList.toggle(c, isActive); });
+          inactiveClasses.forEach(function (c) { t.classList.toggle(c, !isActive); });
+          document.getElementById(t.getAttribute('aria-controls')).hidden = !isActive;
+        });
+        tab.focus();
+      }
+
+      tablist.addEventListener('click', function (e) {
+        var tab = e.target.closest('[role="tab"]');
+        if (tab) activate(tab);
+      });
+
+      tablist.addEventListener('keydown', function (e) {
+        var current = tabs.indexOf(document.activeElement);
+        if (current === -1) return;
+        var next;
+        if      (e.key === 'ArrowRight') next = (current + 1) % tabs.length;
+        else if (e.key === 'ArrowLeft')  next = (current - 1 + tabs.length) % tabs.length;
+        else if (e.key === 'Home')       next = 0;
+        else if (e.key === 'End')        next = tabs.length - 1;
+        else return;
+        e.preventDefault();
+        activate(tabs[next]);
+      });
+    })();
+
+    (function () {
+      var trigger  = document.getElementById('modal-trigger');
+      var overlay  = document.getElementById('modal-overlay');
+      var dialog   = document.getElementById('modal-dialog');
+      var closeBtn = document.getElementById('modal-close');
+      var cancelBtn = document.getElementById('modal-cancel');
+      var confirmBtn = document.getElementById('modal-confirm');
+
+      if (!trigger || !overlay) return;
+
+      var FOCUSABLE = 'button:not([disabled]), [href], input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
+
+      function getFocusable() {
+        return Array.from(dialog.querySelectorAll(FOCUSABLE));
+      }
+
+      function openModal() {
+        overlay.style.display = 'flex';
+        var focusable = getFocusable();
+        if (focusable.length) focusable[0].focus();
+      }
+
+      function closeModal() {
+        overlay.style.display = 'none';
+        trigger.focus();
+      }
+
+      trigger.addEventListener('click', openModal);
+      closeBtn.addEventListener('click', closeModal);
+      cancelBtn.addEventListener('click', closeModal);
+      confirmBtn.addEventListener('click', closeModal);
+
+      // Close on backdrop click — only when clicking the overlay itself, not the dialog
+      overlay.addEventListener('click', function (e) {
+        if (e.target === overlay) closeModal();
+      });
+
+      // Escape closes when modal is open
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && overlay.style.display !== 'none') closeModal();
+      });
+
+      // Focus trap: keep Tab and Shift+Tab inside the dialog
+      dialog.addEventListener('keydown', function (e) {
+        if (e.key !== 'Tab') return;
+        var focusable = getFocusable();
+        var first = focusable[0];
+        var last  = focusable[focusable.length - 1];
+        if (e.shiftKey) {
+          if (document.activeElement === first) { e.preventDefault(); last.focus(); }
+        } else {
+          if (document.activeElement === last)  { e.preventDefault(); first.focus(); }
+        }
+      });
+    })();
+  </script>
+  </body>
+</html>
